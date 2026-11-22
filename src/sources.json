@@ -6052,5 +6052,33 @@
             "app": "https://dev-null.sh",
             "manifest": "https://dev-null.sh/site.webmanifest"
         }
+    },
+    {
+        "id": 798,
+        "urls": {
+            "app": "https://www.skillxgames.com",
+            "manifest": "https://www.skillxgames.com/manifest.webmanifest"
+        }
+    },
+    {
+        "id": 799,
+        "urls": {
+            "app": "https://app.fellowdev.io",
+            "manifest": "https://app.fellowdev.io/manifest.webmanifest"
+        }
+    },
+    {
+        "id": 800,
+        "urls": {
+            "app": "https://learnwithvinci.com",
+            "manifest": "https://learnwithvinci.com/manifest.webmanifest"
+        }
+    },
+    {
+        "id": 801,
+        "urls": {
+            "app": "https://kakurozone.netlify.app",
+            "manifest": "https://kakurozone.netlify.app/manifest.webmanifest"
+        }
     }
 ]

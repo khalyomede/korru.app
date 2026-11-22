@@ -124,7 +124,7 @@ const apps: Array<App> = [
         },
         url: "https://www.jumia.ma/",
         categories: [],
-        disabled: false,
+        disabled: true,
         featuredOnHomePage: false,
     },
     {
@@ -137,7 +137,7 @@ const apps: Array<App> = [
         },
         url: "https://www.olx.in",
         categories: [],
-        disabled: false,
+        disabled: true,
         featuredOnHomePage: false,
     },
     {
@@ -804,7 +804,7 @@ const apps: Array<App> = [
         categories: [
             "utilities",
         ],
-        disabled: false,
+        disabled: true,
         featuredOnHomePage: false,
     },
     {
@@ -1603,7 +1603,7 @@ const apps: Array<App> = [
             maskable: true
         },
         categories: [],
-        disabled: false,
+        disabled: true,
         featuredOnHomePage: false,
     },
     {
@@ -1629,7 +1629,7 @@ const apps: Array<App> = [
             maskable: false,
         },
         categories: [],
-        disabled: false,
+        disabled: true,
         featuredOnHomePage: false,
     },
     {
@@ -1909,7 +1909,7 @@ const apps: Array<App> = [
             maskable: true
         },
         categories: [],
-        disabled: false,
+        disabled: true,
         featuredOnHomePage: false,
     },
     {
@@ -2255,7 +2255,7 @@ const apps: Array<App> = [
         },
         url: "https://pwa-nes.vercel.app",
         categories: [],
-        disabled: false,
+        disabled: true,
         featuredOnHomePage: false,
     },
     {
@@ -2423,7 +2423,7 @@ const apps: Array<App> = [
             maskable: true,
         },
         categories: [],
-        disabled: false,
+        disabled: true,
         featuredOnHomePage: false,
     },
     {
@@ -2629,7 +2629,7 @@ const apps: Array<App> = [
             "games",
             "entertainment",
         ],
-        disabled: false,
+        disabled: true,
         featuredOnHomePage: false,
     },
     {
@@ -2743,7 +2743,7 @@ const apps: Array<App> = [
             "productivity",
             "utilities",
         ],
-        disabled: false,
+        disabled: true,
         featuredOnHomePage: false,
     },
     {
@@ -2816,7 +2816,7 @@ const apps: Array<App> = [
         categories: [
             "games",
         ],
-        disabled: false,
+        disabled: true,
         featuredOnHomePage: false,
     },
     {
@@ -3278,7 +3278,7 @@ const apps: Array<App> = [
             "utilities",
             "business"
         ],
-        disabled: false,
+        disabled: true,
         featuredOnHomePage: false,
     },
     {
@@ -3622,7 +3622,7 @@ const apps: Array<App> = [
         },
         url: "https://www.mooduna.app",
         categories: [],
-        disabled: false,
+        disabled: true,
         featuredOnHomePage: false,
     },
     {
@@ -3674,7 +3674,7 @@ const apps: Array<App> = [
         },
         url: "https://frenzy.finance",
         categories: [],
-        disabled: false,
+        disabled: true,
         featuredOnHomePage: false,
     },
     {
@@ -3843,7 +3843,7 @@ const apps: Array<App> = [
         },
         url: "https://tasklylife.com",
         categories: [],
-        disabled: false,
+        disabled: true,
         featuredOnHomePage: false,
     },
     {
@@ -4311,7 +4311,7 @@ const apps: Array<App> = [
         },
         url: "https://madaaar.netlify.app",
         categories: [],
-        disabled: false,
+        disabled: true,
         featuredOnHomePage: false,
     },
     {
@@ -4506,7 +4506,7 @@ const apps: Array<App> = [
         },
         url: "https://aarils.com",
         categories: [],
-        disabled: false,
+        disabled: true,
         featuredOnHomePage: false,
     },
     {
@@ -4532,7 +4532,7 @@ const apps: Array<App> = [
         },
         url: "https://viaje360.app",
         categories: ["travel", "lifestyle"],
-        disabled: false,
+        disabled: true,
         featuredOnHomePage: false,
     },
     {
@@ -4649,7 +4649,7 @@ const apps: Array<App> = [
         },
         url: "https://trytidal.xyz",
         categories: [],
-        disabled: false,
+        disabled: true,
         featuredOnHomePage: false,
     },
     {
@@ -4772,7 +4772,7 @@ const apps: Array<App> = [
             "games",
             "entertainment",
         ],
-        disabled: false,
+        disabled: true,
         featuredOnHomePage: false,
     },
     {
@@ -5105,7 +5105,7 @@ const apps: Array<App> = [
         },
         url: "https://lovinghate.com",
         categories: ["social", "lifestyle"],
-        disabled: false,
+        disabled: true,
         featuredOnHomePage: false,
     },
     {
@@ -5317,7 +5317,7 @@ const apps: Array<App> = [
             "utilities",
             "lifestyle",
         ],
-        disabled: false,
+        disabled: true,
         featuredOnHomePage: false,
     },
     {
@@ -5492,7 +5492,7 @@ const apps: Array<App> = [
         },
         url: "https://xtok.news",
         categories: ["social", "entertainment", "news"],
-        disabled: false,
+        disabled: true,
         featuredOnHomePage: false,
     },
     {
@@ -5518,7 +5518,7 @@ const apps: Array<App> = [
         },
         url: "https://kwverdit.com",
         categories: [],
-        disabled: false,
+        disabled: true,
         featuredOnHomePage: false,
     },
     {
@@ -5609,7 +5609,7 @@ const apps: Array<App> = [
         },
         url: "https://sqlprotocol.com",
         categories: ["education", "games"],
-        disabled: false,
+        disabled: true,
         featuredOnHomePage: false,
     }, {
         id: 438,
@@ -5660,7 +5660,7 @@ const apps: Array<App> = [
         },
         url: "https://pascar.run",
         categories: [],
-        disabled: false,
+        disabled: true,
         featuredOnHomePage: false,
     },
     {
@@ -5754,7 +5754,7 @@ const apps: Array<App> = [
             "productivity",
             "utilities",
         ],
-        disabled: false,
+        disabled: true,
         featuredOnHomePage: false,
     },
     {
@@ -5819,7 +5819,7 @@ const apps: Array<App> = [
         },
         url: "https://boltz.exchange",
         categories: [],
-        disabled: false,
+        disabled: true,
         featuredOnHomePage: false,
     },
     {
@@ -6003,7 +6003,7 @@ const apps: Array<App> = [
         },
         url: "https://truthseekers.fun",
         categories: [],
-        disabled: false,
+        disabled: true,
         featuredOnHomePage: false,
     },
     {
@@ -6302,7 +6302,7 @@ const apps: Array<App> = [
         },
         url: "https://archivist.anasdew.com",
         categories: [],
-        disabled: false,
+        disabled: true,
         featuredOnHomePage: false,
     },
     {
@@ -6341,7 +6341,7 @@ const apps: Array<App> = [
         },
         url: "https://pareho.fun",
         categories: ["games", "entertainment"],
-        disabled: false,
+        disabled: true,
         featuredOnHomePage: false,
     },
     {
@@ -6817,7 +6817,7 @@ const apps: Array<App> = [
         categories: [
             "games",
         ],
-        disabled: false,
+        disabled: true,
         featuredOnHomePage: false,
     },
     {
@@ -7148,7 +7148,7 @@ const apps: Array<App> = [
         },
         url: "https://turing-code.pages.dev",
         categories: [],
-        disabled: false,
+        disabled: true,
         featuredOnHomePage: false,
     },
     {
@@ -7200,7 +7200,7 @@ const apps: Array<App> = [
         },
         url: "https://terminal.algola.ai",
         categories: [],
-        disabled: false,
+        disabled: true,
         featuredOnHomePage: false,
     },
     {
@@ -7265,7 +7265,7 @@ const apps: Array<App> = [
         },
         url: "https://autosmoke.dev",
         categories: [],
-        disabled: false,
+        disabled: true,
         featuredOnHomePage: false,
     },
     {
@@ -7434,7 +7434,7 @@ const apps: Array<App> = [
         },
         url: "https://zerentry.com",
         categories: [],
-        disabled: false,
+        disabled: true,
         featuredOnHomePage: false,
     },
     {
@@ -7611,7 +7611,7 @@ const apps: Array<App> = [
             "social",
             "productivity",
         ],
-        disabled: false,
+        disabled: true,
         featuredOnHomePage: false,
     },
     {
@@ -7678,7 +7678,7 @@ const apps: Array<App> = [
         },
         url: "https://fureezu.com",
         categories: [],
-        disabled: false,
+        disabled: true,
         featuredOnHomePage: false,
     },
     {
@@ -7876,7 +7876,7 @@ const apps: Array<App> = [
         },
         url: "https://apex-racing-v1.vercel.app",
         categories: ["games", "entertainment"],
-        disabled: false,
+        disabled: true,
         featuredOnHomePage: false,
     },
     {
@@ -7951,7 +7951,7 @@ const apps: Array<App> = [
             "productivity",
             "utilities",
         ],
-        disabled: false,
+        disabled: true,
         featuredOnHomePage: false,
     },
     {
@@ -7967,7 +7967,7 @@ const apps: Array<App> = [
             "education",
             "games",
         ],
-        disabled: false,
+        disabled: true,
         featuredOnHomePage: false,
     },
     {
@@ -8051,7 +8051,7 @@ const apps: Array<App> = [
             "education",
             "productivity",
         ],
-        disabled: false,
+        disabled: true,
         featuredOnHomePage: false,
     },
     {
@@ -8164,7 +8164,7 @@ const apps: Array<App> = [
             "finance",
             "utilities",
         ],
-        disabled: false,
+        disabled: true,
         featuredOnHomePage: false,
     },
     {
@@ -8411,7 +8411,7 @@ const apps: Array<App> = [
             maskable: false,
         },
         categories: [],
-        disabled: false,
+        disabled: true,
         featuredOnHomePage: false,
     },
     {
@@ -9030,7 +9030,7 @@ const apps: Array<App> = [
             maskable: true,
         },
         categories: [],
-        disabled: false,
+        disabled: true,
         featuredOnHomePage: false,
     },
     {
@@ -9260,7 +9260,7 @@ const apps: Array<App> = [
             "education",
             "reference",
         ],
-        disabled: false,
+        disabled: true,
         featuredOnHomePage: false,
     },
     {
@@ -9650,7 +9650,7 @@ const apps: Array<App> = [
             "games",
             "entertainment",
         ],
-        disabled: false,
+        disabled: true,
         featuredOnHomePage: false,
     },
     {
@@ -9875,7 +9875,7 @@ const apps: Array<App> = [
             "productivity",
             "lifestyle",
         ],
-        disabled: false,
+        disabled: true,
         featuredOnHomePage: false,
     },
     {
@@ -10081,7 +10081,7 @@ const apps: Array<App> = [
             maskable: true,
         },
         categories: [],
-        disabled: false,
+        disabled: true,
         featuredOnHomePage: false,
     },
     {
@@ -10137,7 +10137,7 @@ const apps: Array<App> = [
             maskable: false,
         },
         categories: [],
-        disabled: false,
+        disabled: true,
         featuredOnHomePage: false,
     },
     {
@@ -10179,7 +10179,7 @@ const apps: Array<App> = [
             maskable: false,
         },
         categories: [],
-        disabled: false,
+        disabled: true,
         featuredOnHomePage: false,
     },
     {
@@ -10234,7 +10234,7 @@ const apps: Array<App> = [
             maskable: false,
         },
         categories: [],
-        disabled: false,
+        disabled: true,
         featuredOnHomePage: false,
     },
     {
@@ -10529,6 +10529,69 @@ const apps: Array<App> = [
         },
         featuredOnHomePage: false,
         disabled: false,
+    },
+    {
+        id: 798,
+        name: "SkillXGames",
+        description: "A retro arcade of short, skill-based games: memory, puzzle, logic and quick games, plus the Zip & the Gang cabinets from SkillxTube.",
+        url: "https://www.skillxgames.com",
+        categories: [
+            "games",
+            "education",
+            "entertainment",
+        ],
+        icon: {
+            url: "https://www.skillxgames.com/icons/icon-maskable-512.png",
+            maskable: true,
+        },
+        disabled: false,
+        featuredOnHomePage: false,
+    },
+    {
+        id: 799,
+        name: "Fellow",
+        description: "Track your favorite apps and get notified when they get featured on the App Store",
+        url: "https://app.fellowdev.io",
+        icon: {
+            url: "https://app.fellowdev.io/icons/icon-512x512.png",
+            maskable: true,
+        },
+        categories: [
+            "productivity",
+            "developer",
+            "business",
+        ],
+        disabled: false,
+        featuredOnHomePage: false,
+    },
+    {
+        id: 800,
+        name: "Vinci",
+        description: "Learn AI engineering, Python and machine learning through hands-on interactive lessons.",
+        url: "https://learnwithvinci.com",
+        categories: [
+            "education",
+            "productivity",
+        ],
+        icon: {
+            url: "https://learnwithvinci.com/icons/icon-maskable-192.png",
+            maskable: true,
+        },
+        disabled: false,
+        featuredOnHomePage: false,
+    },
+    {
+        id: 801,
+        name: "Kakuro Zone",
+        description: "Daily Kakuro number puzzles.",
+        url: "https://kakurozone.netlify.app",
+        icon: {
+            url: "https://kakurozone.netlify.app/icon-192.png",
+            maskable: false,
+        },
+        categories: [],
+        disabled: false,
+        featuredOnHomePage: false,
     },
 ];
 

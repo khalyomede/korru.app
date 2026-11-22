@@ -964,6 +964,12 @@ const complements: Array<Partial<App>> = [
             "health",
         ],
     },
+    {
+        id: 801,
+        categories: [
+            "games",
+        ],
+    },
 ];
 
 export default complements;
