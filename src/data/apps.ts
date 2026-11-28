@@ -10652,6 +10652,21 @@ const apps: Array<App> = [
         disabled: false,
         featuredOnHomePage: false,
     },
-];
+    {
+                id: 806,
+                name: "Dark Money",
+                description: "Cashback at 200+ stores and growing, plus cashback at local businesses. Members earn 70% of commissions; founding members earn 100% of their first confirmed commission.",
+                url: "https://darkmoney.strangefawkes.com",
+                icon: {
+                                url: "https://darkmoney.strangefawkes.com/icon-maskable-512.png",
+                                maskable: true,
+                },
+                categories: [
+                                "shopping"
+                            ],
+                disabled: false,
+                featuredOnHomePage: false,
+    },
+                ];
 
 export default apps;
