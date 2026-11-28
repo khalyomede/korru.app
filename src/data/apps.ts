@@ -10593,6 +10593,65 @@ const apps: Array<App> = [
         disabled: false,
         featuredOnHomePage: false,
     },
+    {
+        id: 802,
+        name: "FOBO",
+        description: "The launchpad with a floor price. Every trade lifts the floor. The price never goes below it.",
+        url: "https://fobo.fun",
+        icon: {
+            url: "https://fobo.fun/app-icons/icon-maskable-512.png",
+            maskable: true,
+        },
+        categories: [],
+        disabled: false,
+        featuredOnHomePage: false,
+    },
+    {
+        id: 803,
+        name: "Ancient Atlas",
+        description: "A map and timeline of the ancient world: archaeological sites, ancient cities and historical events, each traced to its sources.",
+        url: "https://atlas.ancientcontent.com",
+        categories: [
+            "education",
+            "books",
+            "travel",
+        ],
+        icon: {
+            url: "https://atlas.ancientcontent.com/brand/maskable-192.png",
+            maskable: true,
+        },
+        disabled: false,
+        featuredOnHomePage: false,
+    },
+    {
+        id: 804,
+        name: "Olumino",
+        description: "Free flashcards and notes with FSRS-7 spaced repetition. Markdown, math and code, and it works offline.",
+        url: "https://olumino.app/home",
+        categories: [
+            "education",
+            "productivity"
+        ],
+        icon: {
+            url: "https://olumino.app/icon-512.png",
+            maskable: true,
+        },
+        disabled: false,
+        featuredOnHomePage: false,
+    },
+    {
+        id: 805,
+        name: "BattleDrones",
+        description: "A mobile RTS: two armies of flying and ground drones battle for territory and resources.",
+        url: "https://simonw.github.io/battledrones",
+        icon: {
+            url: "https://simonw.github.io/battledrones/icons/icon-512.png",
+            maskable: true,
+        },
+        categories: [],
+        disabled: false,
+        featuredOnHomePage: false,
+    },
 ];
 
 export default apps;

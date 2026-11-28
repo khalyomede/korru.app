@@ -6080,5 +6080,37 @@
             "app": "https://kakurozone.netlify.app",
             "manifest": "https://kakurozone.netlify.app/manifest.webmanifest"
         }
+    },
+    {
+        "id": 802,
+        "urls": {
+            "app": "https://fobo.fun",
+            "manifest": "https://fobo.fun/manifest.webmanifest"
+        },
+        "disabled": false
+    },
+    {
+        "id": 803,
+        "urls": {
+            "app": "https://atlas.ancientcontent.com",
+            "manifest": "https://atlas.ancientcontent.com/manifest.webmanifest"
+        },
+        "disabled": false
+    },
+    {
+        "id": 804,
+        "urls": {
+            "app": "https://olumino.app/home",
+            "manifest": "https://olumino.app/manifest.webmanifest"
+        },
+        "disabled": false
+    },
+    {
+        "id": 805,
+        "urls": {
+            "app": "https://simonw.github.io/battledrones",
+            "manifest": "https://simonw.github.io/battledrones/manifest.webmanifest"
+        },
+        "disabled": false
     }
 ]
