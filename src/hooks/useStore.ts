@@ -102,6 +102,15 @@ const defaultFilters: Array<Filter> = [
     },
     {
         id: 10,
+        name: "learn",
+        selected: false,
+        categories: [
+            "education",
+        ],
+        default: false,
+    },
+    {
+        id: 11,
         name: "tools",
         selected: false,
         categories: [
@@ -110,7 +119,7 @@ const defaultFilters: Array<Filter> = [
         default: false,
     },
     {
-        id: 11,
+        id: 12,
         name: "developer",
         selected: false,
         categories: [
